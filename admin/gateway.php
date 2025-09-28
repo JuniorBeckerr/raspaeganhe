@@ -1174,13 +1174,13 @@ if (!$gatewayproprio) {
                     <form method="POST">
                         <h2 class="form-title">
                             <i class="fas fa-credit-card"></i>
-                            Credenciais DigitoPay
+                            Credenciais Efibank
                         </h2>
                         
                         <div class="digitopay-warning">
                             <i class="fas fa-info-circle"></i>
                             <div class="digitopay-warning-content">
-                                <strong>DigitoPay:</strong> Certifique-se de que suas credenciais são válidas e que o webhook está configurado corretamente para receber as notificações de pagamento.
+                                <strong>Efibank:</strong> Certifique-se de que suas credenciais são válidas e que o webhook está configurado corretamente para receber as notificações de pagamento.
                             </div>
                         </div>
                         
